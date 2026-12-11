@@ -20,8 +20,8 @@
   "author": "Mike Pirog",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.15.3",
-    "mongodb": "^2.2.30"
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0"
   },
   "devDependencies": {
     "nodemon": "^1.11.0"

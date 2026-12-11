@@ -46,7 +46,7 @@
     "fs-extra": "^0.18.2",
     "github": "^9.2.0",
     "inquirer": "^3.1.1",
-    "ip": "^1.1.5",
+    "ip": "^2.0.1",
     "js-yaml": "^3.4.6",
     "jsonfile": "^2.4.0",
     "kalabox-stats-client": "^0.2.1",
@@ -57,20 +57,20 @@
     "restler": "^3.4.0",
     "semver": "^5.4.1",
     "shell-escape": "https://github.com/thinktandem/node-shell-escape/tarball/master",
-    "shelljs": "^0.6.0",
+    "shelljs": "^0.10.0",
     "sudo-block": "^2.0.0",
     "sync-exec": "^0.6.2",
-    "uuid": "^2.0.1",
+    "uuid": "^14.0.3",
     "winston": "^2.2.0",
     "yargonaut": "^1.1.2",
     "yargs": "^6.6.0",
-    "yargs-parser": "^4.2.1"
+    "yargs-parser": "^22.0.0"
   },
   "devDependencies": {
     "bats": "git+https://github.com/sstephenson/bats.git#master",
     "chai": "^3.5.0",
     "gitbook-cli": "^2.3.0",
-    "grunt": "^0.4.5",
+    "grunt": "^1.6.3",
     "grunt-bump": "0.7.0",
     "grunt-contrib-clean": "^1.0.0",
     "grunt-contrib-copy": "^1.0.0",
@@ -81,6 +81,6 @@
     "grunt-shell": "^1.1.1",
     "jshint-stylish": "~1.0.0",
     "matchdep": "^0.3.0",
-    "pkg": "^4.1.0"
+    "pkg": "^5.8.1"
   }
 }
